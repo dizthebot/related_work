@@ -102,6 +102,7 @@ Slides and videos from my Briefings:
   - [Zoom CVE-2025-64741](https://www.zoom.com/en/trust/security-bulletin/zsb-25043/)
   - [Zoom CVE-2026-53407](https://www.zoom.com/en/trust/security-bulletin/zsb-26010/)
   - [Zoom CVE-2026-53408](https://www.zoom.com/en/trust/security-bulletin/zsb-26010/)
+  - [Zoom CVE-2026-53418](https://www.zoom.com/en/trust/security-bulletin/zsb-26019/)
   - [Xiaomi CVE-2023-26321](https://trust.mi.com/misrc/bulletins/advisory?cveId=541)
   - [TikTok CVE-2022-28799](https://www.microsoft.com/en-us/security/blog/2022/08/31/vulnerability-in-tiktok-android-app-could-lead-to-one-click-account-hijacking/)
   - [TikTok CVE-2024-45240](https://nvd.nist.gov/vuln/detail/CVE-2024-45240)
